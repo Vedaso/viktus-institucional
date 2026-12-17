@@ -6,6 +6,7 @@
 // próprio de uma página continua nela, como CSS importado depois deste layout.
 import '../styles/site.css';
 import ChatIdeia from '../components/ChatIdeia.astro';
+import ContatoWhatsApp from '../components/ContatoWhatsApp.astro';
 
 interface Props {
   title: string;
@@ -92,11 +93,12 @@ const buildCommit = import.meta.env.GIT_COMMIT ?? process.env.GIT_COMMIT ?? 'dev
     <footer class="foot">
       <div class="shell foot__in">
         <span class="wordmark" role="img" aria-label="Viktus"></span>
-        <p>© 2026 Viktus <span class="nw">· <a href="mailto:contato@viktus.com.br">contato@viktus.com.br</a></span> <span class="nw">· <a href="/privacidade/">Privacidade</a></span> <span class="nw">· <a href="/termos/">Termos</a></span></p>
+        <p>© 2026 Viktus <span class="nw">· <a href="https://wa.me/5582988588630?text=VIKTUS%20%C2%B7%20vim%20pelo%20site" target="_blank" rel="noopener">WhatsApp (82) 98858-8630</a></span> <span class="nw">· <a href="mailto:contato@viktus.com.br">contato@viktus.com.br</a></span> <span class="nw">· <a href="/privacidade/">Privacidade</a></span> <span class="nw">· <a href="/termos/">Termos</a></span></p>
       </div>
     </footer>
 
     <ChatIdeia />
+    <ContatoWhatsApp />
 
     <script is:inline>
       // Revelação no scroll. Marca <html class="js"> primeiro: sem isso o CSS acima nem começa,
