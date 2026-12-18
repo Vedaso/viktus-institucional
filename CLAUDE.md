@@ -12,15 +12,15 @@ com status em tempo real e serve como âncora para Meta Business Verification.
 ## Produtos da família Viktus
 | Produto | URL | Status |
 |---|---|---|
-| Viktus Finanças | `financas.viktus.com.br` | Em produção |
+| Viktus Finanças | `financas.viktus.com.br` | Em produção, "Em breve" no site desde 18/12/2026 |
 | Viktus Care | `care.viktus.com.br` | Em produção |
 | Viktus Spaces | `spaces.viktus.com.br` | Em produção |
 | Viktus Estudos | `estudos.viktus.com.br` | Em produção |
 | Viktus Telas | `telas.viktus.com.br` | Em produção (Super Pizza) |
 
 
-A home nova (aprovada pelo Victor em 18/11/2026) mostra 6 produtos: Finanças, Care, Spaces, Telas,
-Agro e Tráfego (o Tráfego entrou por decisão dele nessa data, revendo a de 02/10). Argus segue fora.
+A home (18/12/2026, brief 519) lista 3 soluções prontas para vender (Care, Spaces, Telas) e o Finanças
+como "Em breve", sem link nem preço; Agro e Tráfego ficam fora até serem liberados. Argus segue fora.
 
 **Sem Guri no site** (Victor, 18/11/2026: "tirar apenas do site, deixar no resto dos docs por hora").
 **CNPJ da Viktus só em Privacidade e Termos (27/11/2026):** Viktus Tecnologia Ltda, CNPJ
