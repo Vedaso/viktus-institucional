@@ -12,7 +12,7 @@ com status em tempo real e serve como âncora para Meta Business Verification.
 ## Produtos da família Viktus
 | Produto | URL | Status |
 |---|---|---|
-| Viktus Finanças | `financas.viktus.com.br` | Em produção |
+| Viktus Finanças | `financas.viktus.com.br` | Em produção, "Em breve" no site desde 18/12/2026 |
 | Viktus Care | `care.viktus.com.br` | Em produção |
 | Viktus Spaces | `spaces.viktus.com.br` | Em produção |
 | Viktus Estudos | `estudos.viktus.com.br` | Em produção |
