@@ -6,8 +6,22 @@ import ContatoWhatsApp from '../components/ContatoWhatsApp.astro';
 const buildCommit = import.meta.env.GIT_COMMIT ?? process.env.GIT_COMMIT ?? 'dev';
 const canonical = new URL('/', Astro.site).href;
 const ogImage = new URL('/og-home.png', Astro.site).href;
-const title = 'Viktus · Sistemas que nascem do seu processo';
-const description = 'A Viktus entende como a sua empresa já trabalha e constrói o sistema em volta disso. Atendimento, reserva de espaço e telas da loja já rodam em empresas reais; a gestão financeira chega em breve.';
+const title = 'Viktus | Sistemas para clínicas, salas e lojas, e sob medida';
+const description = 'Atendimento e agendamento para clínicas, reserva e gestão de salas, TVs da loja trocadas pelo celular. E sistema sob medida quando o processo é só seu.';
+// Only facts already visible on the site. Company tax id stays out (18/11/2026 decision).
+const jsonLd = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization', '@id': canonical + '#organizacao', name: 'Viktus', url: canonical,
+      logo: new URL('/android-chrome-512.png', Astro.site).href, description,
+      email: 'contato@viktus.com.br',
+      contactPoint: { '@type': 'ContactPoint', contactType: 'sales', telephone: '+55-82-98858-8630', areaServed: 'BR', availableLanguage: 'pt-BR' },
+      sameAs: ['https://www.instagram.com/viktusoficial'],
+    },
+    { '@type': 'WebSite', '@id': canonical + '#site', name: 'Viktus', url: canonical, inLanguage: 'pt-BR', publisher: { '@id': canonical + '#organizacao' } },
+  ],
+});
 ---
 <!doctype html>
 <html lang="pt-BR">
@@ -20,12 +34,16 @@ const description = 'A Viktus entende como a sua empresa já trabalha e constró
 <meta name="color-scheme" content="dark light">
 <link rel="canonical" href={canonical}>
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Viktus">
 <meta property="og:title" content={title}>
 <meta property="og:description" content={description}>
 <meta property="og:url" content={canonical}>
 <meta property="og:image" content={ogImage}>
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
+<script is:inline type="application/ld+json" set:html={jsonLd}></script>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
