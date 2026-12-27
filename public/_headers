@@ -4,6 +4,12 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
 
+# O mesmo site também responde no endereço do Pages. Só viktus.com.br deve aparecer no Google.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
+
 # Nome com hash de conteúdo: uma fonte nova é um arquivo novo, então o cache pode ser eterno.
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
